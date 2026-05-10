@@ -1,0 +1,25 @@
+# ===== Sensitive credentials — NEVER COMMIT =====
+*.pem
+*.key
+*accessKeys*
+.env
+.aws/
+
+# ===== macOS =====
+.DS_Store
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Kafka =====
+kafka-logs/
+kafka_2.*/
+*.log
